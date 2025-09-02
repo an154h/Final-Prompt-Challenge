@@ -27,8 +27,8 @@ You can manage tasks manually or ask the AI to do it for you.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/your-username/task-ai-assistant.git
-   cd task-ai-assistant
+   git clone https://github.com/an154h/Final-Prompt-Challenge.git
+   cd src
    ```
 
 2. Install dependencies:
