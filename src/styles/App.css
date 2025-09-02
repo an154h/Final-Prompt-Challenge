@@ -1,0 +1,145 @@
+/* App.css */
+
+/* Overall page background with gradient */
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #000000, #8B0000, #FF4500); /* black → dark red → sunset orange */
+  color: #fff;
+}
+
+/* Container holding both columns */
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Flex container for left and right columns */
+.flex-container {
+  display: flex;
+  height: 100%;
+  gap: 20px;
+}
+
+/* Left column: Task List */
+.left-column {
+  flex: 1;
+  background-color: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 10px;
+  overflow-y: auto;
+}
+
+/* Right column matches tasks column style */
+.right-column {
+  flex: 1;
+  padding: 20px;
+  border-left: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #1a0000, #330000, #ff4500); /* subtle black to red sunset */
+  color: #fff;
+}
+
+/* Chat input group styling */
+.right-column .input-group {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.right-column .input-group input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+}
+
+.right-column .input-group button {
+  padding: 8px 12px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: crimson;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Input group for tasks and AI */
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: crimson;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #FF6347; /* lighter red on hover */
+}
+
+/* Task list items */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* Chat box */
+.ai-log {
+  flex: 1; /* fills remaining height */
+  overflow-y: auto; /* allows scroll inside chat box */
+  padding: 10px;
+  background-color: rgba(0,0,0,0.5); /* slightly transparent */
+  border-radius: 8px;
+}
+
+/* Chat bubble styles */
+.ai-log-entry {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 80%;
+  word-wrap: break-word;
+}
+
+.ai-log-entry.user {
+  background-color: #ff4d4d; /* crimson bubble for user */
+  align-self: flex-end;
+}
+
+.ai-log-entry.ai {
+  background-color: #330000; /* dark red/black bubble for AI */
+  align-self: flex-start;
+}
